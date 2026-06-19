@@ -1,0 +1,15 @@
+{
+  "port": 18080,
+  "admin_port": 18081,
+  "strategy": "round_robin",
+  "health_check": {
+    "interval_seconds": 2,
+    "timeout_seconds": 1,
+    "path": "/health"
+  },
+  "backends": [
+    "http://localhost:9001",
+    "http://localhost:9002",
+    "http://localhost:9003"
+  ]
+}

@@ -1,0 +1,13 @@
+Requests through Pulse:
+served by api-1
+served by api-2
+served by api-3
+served by api-1
+served by api-2
+served by api-3
+served by api-1
+served by api-2
+served by api-3
+
+Admin stats:
+{"service":"pulse","time_utc":"2026-06-19T20:50:48Z","backends":[{"url":"http://localhost:9001","alive":true,"active_connections":0,"total_requests":3,"failed_requests":0},{"url":"http://localhost:9002","alive":true,"active_connections":0,"total_requests":3,"failed_requests":0},{"url":"http://localhost:9003","alive":true,"active_connections":0,"total_requests":3,"failed_requests":0}]}
